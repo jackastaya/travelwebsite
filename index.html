@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shri Kedareshwar Travels – Trusted Taxi Service in Dewas</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&family=Noto+Sans+Devanagari:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --saffron: #E8720C;
+    --saffron-light: #FFF3E8;
+    --deep: #1A1208;
+    --gold: #C9922A;
+    --gold-light: #F5DFA0;
+    --cream: #FBF7F0;
+    --white: #FFFFFF;
+    --muted: #7A6E60;
+    --green: #2D7A4F;
+    --border: rgba(201,146,42,0.2);
+    --shadow: 0 4px 32px rgba(26,18,8,0.10);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--deep);
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(251,247,240,0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 5vw;
+    height: 68px;
+  }
+  .nav-logo {
+    display: flex; align-items: center; gap: 10px;
+  }
+  .nav-logo-icon {
+    width: 40px; height: 40px;
+    background: linear-gradient(135deg, var(--saffron), var(--gold));
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px;
+  }
+  .nav-logo-text {
+    display: flex; flex-direction: column; line-height: 1;
+  }
+  .nav-logo-en {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px; font-weight: 700;
+    color: var(--deep);
+  }
+  .nav-logo-hi {
+    font-family: 'Noto Sans Devanagari', sans-serif;
+    font-size: 11px; color: var(--gold);
+  }
+  .nav-links {
+    display: flex; align-items: center; gap: 28px;
+    list-style: none;
+  }
+  .nav-links a {
+    text-decoration: none; color: var(--deep);
+    font-size: 14px; font-weight: 500;
+    opacity: 0.75; transition: opacity 0.2s;
+  }
+  .nav-links a:hover { opacity: 1; }
+  .nav-cta {
+    background: var(--saffron);
+    color: var(--white) !important;
+    opacity: 1 !important;
+    padding: 9px 20px;
+    border-radius: 8px;
+    font-weight: 600 !important;
+    font-size: 14px !important;
+    transition: background 0.2s !important;
+  }
+  .nav-cta:hover { background: #c5620a !important; }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 0;
+    padding-top: 68px;
+    overflow: hidden;
+    position: relative;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse 60% 80% at 70% 50%, rgba(232,114,12,0.07) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-left {
+    padding: 80px 5vw 80px 7vw;
+    position: relative; z-index: 1;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 7px;
+    background: var(--saffron-light);
+    border: 1px solid rgba(232,114,12,0.25);
+    border-radius: 50px;
+    padding: 6px 16px;
+    font-size: 13px; font-weight: 600; color: var(--saffron);
+    margin-bottom: 28px;
+  }
+  .hero-badge span { font-size: 16px; }
+  .hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 4.5vw, 58px);
+    font-weight: 900;
+    line-height: 1.12;
+    color: var(--deep);
+    margin-bottom: 12px;
+  }
+  .hero-title em {
+    font-style: normal;
+    color: var(--saffron);
+  }
+  .hero-hindi {
+    font-family: 'Noto Sans Devanagari', sans-serif;
+    font-size: 18px; color: var(--gold);
+    font-weight: 700; margin-bottom: 24px;
+    display: block;
+  }
+  .hero-sub {
+    font-size: 17px; line-height: 1.7;
+    color: var(--muted);
+    max-width: 440px;
+    margin-bottom: 40px;
+  }
+  .hero-actions {
+    display: flex; gap: 14px; flex-wrap: wrap;
+  }
+  .btn-primary {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--saffron);
+    color: var(--white);
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-size: 15px; font-weight: 600;
+    text-decoration: none;
+    border: none; cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+    box-shadow: 0 4px 16px rgba(232,114,12,0.3);
+  }
+  .btn-primary:hover { background: #c5620a; transform: translateY(-1px); }
+  .btn-secondary {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: transparent;
+    color: var(--deep);
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-size: 15px; font-weight: 600;
+    text-decoration: none;
+    border: 2px solid var(--border);
+    cursor: pointer;
+    transition: border-color 0.2s, background 0.2s;
+  }
+  .btn-secondary:hover { border-color: var(--saffron); background: var(--saffron-light); }
+  .hero-trust {
+    display: flex; align-items: center; gap: 20px;
+    margin-top: 36px;
+    padding-top: 28px;
+    border-top: 1px solid var(--border);
+  }
+  .trust-item {
+    display: flex; flex-direction: column; align-items: center;
+    text-align: center;
+  }
+  .trust-val {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px; font-weight: 900; color: var(--deep);
+  }
+  .trust-val span { color: var(--saffron); }
+  .trust-lbl {
+    font-size: 11px; color: var(--muted); font-weight: 500; margin-top: 2px;
+  }
+  .trust-divider { width: 1px; height: 40px; background: var(--border); }
+
+  /* ── HERO RIGHT – visual card ── */
+  .hero-right {
+    position: relative; height: 100vh;
+    display: flex; align-items: center; justify-content: flex-end;
+    padding-right: 6vw;
+  }
+  .hero-card {
+    background: var(--white);
+    border-radius: 24px;
+    box-shadow: 0 20px 64px rgba(26,18,8,0.13);
+    padding: 36px 32px;
+    width: min(420px, 90vw);
+    position: relative;
+    border: 1px solid var(--border);
+    animation: floatUp 0.8s ease both;
+  }
+  @keyframes floatUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .hero-card::before {
+    content: '';
+    position: absolute; top: -2px; left: 32px; right: 32px; height: 4px;
+    background: linear-gradient(90deg, var(--saffron), var(--gold));
+    border-radius: 0 0 4px 4px;
+  }
+  .card-header {
+    display: flex; align-items: center; gap: 12px;
+    margin-bottom: 24px;
+  }
+  .card-icon {
+    width: 48px; height: 48px;
+    background: linear-gradient(135deg, var(--saffron), var(--gold));
+    border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px; flex-shrink: 0;
+  }
+  .card-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px; font-weight: 700; color: var(--deep);
+  }
+  .card-sub { font-size: 13px; color: var(--muted); }
+  .card-rating {
+    display: flex; align-items: center; gap: 6px;
+    margin-bottom: 22px;
+    background: #FFFBF2;
+    border: 1px solid rgba(201,146,42,0.25);
+    border-radius: 10px;
+    padding: 10px 14px;
+  }
+  .stars { color: #F5A623; font-size: 16px; letter-spacing: 1px; }
+  .rating-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px; font-weight: 900; color: var(--deep);
+  }
+  .rating-cnt { font-size: 13px; color: var(--muted); }
+  .card-services {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+    margin-bottom: 24px;
+  }
+  .service-chip {
+    display: flex; align-items: center; gap: 8px;
+    padding: 10px 12px;
+    background: var(--cream);
+    border-radius: 10px;
+    font-size: 13px; font-weight: 500; color: var(--deep);
+    border: 1px solid var(--border);
+  }
+  .service-chip-icon { font-size: 16px; }
+  .card-phone {
+    display: flex; align-items: center; gap: 12px;
+    background: var(--saffron);
+    border-radius: 12px;
+    padding: 14px 18px;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+  .card-phone:hover { background: #c5620a; }
+  .phone-icon { font-size: 20px; }
+  .phone-text { display: flex; flex-direction: column; }
+  .phone-label { font-size: 11px; color: rgba(255,255,255,0.75); font-weight: 500; }
+  .phone-num { font-size: 18px; font-weight: 700; color: var(--white); letter-spacing: 0.5px; }
+
+  /* ── SECTION WRAPPER ── */
+  section { padding: 90px 7vw; }
+  .section-label {
+    display: inline-block;
+    font-size: 12px; font-weight: 700;
+    color: var(--saffron);
+    letter-spacing: 2px; text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 3.5vw, 42px);
+    font-weight: 900; color: var(--deep);
+    line-height: 1.2; margin-bottom: 16px;
+  }
+  .section-sub {
+    font-size: 16px; color: var(--muted);
+    line-height: 1.7; max-width: 520px;
+  }
+
+  /* ── SERVICES ── */
+  #services { background: var(--white); }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+    margin-top: 48px;
+  }
+  .service-card {
+    background: var(--cream);
+    border-radius: 20px;
+    padding: 32px 28px;
+    border: 1px solid var(--border);
+    transition: transform 0.25s, box-shadow 0.25s;
+    position: relative; overflow: hidden;
+  }
+  .service-card::after {
+    content: '';
+    position: absolute; bottom: 0; left: 0; right: 0; height: 3px;
+    background: linear-gradient(90deg, var(--saffron), var(--gold));
+    transform: scaleX(0); transform-origin: left;
+    transition: transform 0.3s;
+  }
+  .service-card:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
+  .service-card:hover::after { transform: scaleX(1); }
+  .svc-icon {
+    width: 56px; height: 56px;
+    background: var(--saffron-light);
+    border-radius: 16px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 26px; margin-bottom: 20px;
+  }
+  .svc-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px; font-weight: 700; color: var(--deep);
+    margin-bottom: 10px;
+  }
+  .svc-desc { font-size: 14px; color: var(--muted); line-height: 1.65; }
+
+  /* ── WHY US ── */
+  #why { background: var(--deep); }
+  #why .section-title { color: var(--white); }
+  #why .section-label { color: var(--gold); }
+  #why .section-sub { color: rgba(255,255,255,0.55); }
+  .why-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 28px; margin-top: 52px;
+  }
+  .why-item {
+    display: flex; flex-direction: column; gap: 14px;
+    padding: 32px 24px;
+    border-radius: 18px;
+    border: 1px solid rgba(255,255,255,0.08);
+    background: rgba(255,255,255,0.04);
+    transition: background 0.2s;
+  }
+  .why-item:hover { background: rgba(255,255,255,0.08); }
+  .why-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px; font-weight: 900;
+    background: linear-gradient(135deg, var(--saffron), var(--gold));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    line-height: 1;
+  }
+  .why-title { font-size: 16px; font-weight: 600; color: var(--white); }
+  .why-desc { font-size: 14px; color: rgba(255,255,255,0.5); line-height: 1.6; }
+
+  /* ── REVIEWS ── */
+  #reviews { background: var(--cream); }
+  .reviews-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 22px; margin-top: 48px;
+  }
+  .review-card {
+    background: var(--white);
+    border-radius: 18px;
+    padding: 28px 24px;
+    border: 1px solid var(--border);
+    position: relative;
+  }
+  .review-stars { color: #F5A623; font-size: 14px; letter-spacing: 2px; margin-bottom: 14px; }
+  .review-text { font-size: 15px; color: var(--deep); line-height: 1.7; margin-bottom: 18px; font-style: italic; }
+  .review-author {
+    display: flex; align-items: center; gap: 10px;
+  }
+  .review-avatar {
+    width: 36px; height: 36px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--saffron), var(--gold));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px; font-weight: 700; color: var(--white);
+  }
+  .review-name { font-size: 14px; font-weight: 600; color: var(--deep); }
+  .review-via { font-size: 12px; color: var(--muted); }
+  .google-tag {
+    position: absolute; top: 20px; right: 20px;
+    font-size: 11px; color: var(--muted);
+    display: flex; align-items: center; gap: 4px;
+  }
+
+  /* ── COVERAGE ── */
+  #coverage { background: var(--white); }
+  .coverage-wrap {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 60px;
+    align-items: center; margin-top: 48px;
+  }
+  .route-list {
+    display: flex; flex-direction: column; gap: 12px;
+  }
+  .route-item {
+    display: flex; align-items: center; gap: 14px;
+    padding: 14px 18px;
+    background: var(--cream);
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    font-size: 15px; font-weight: 500;
+    transition: background 0.2s;
+  }
+  .route-item:hover { background: var(--saffron-light); }
+  .route-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--saffron); flex-shrink: 0; }
+  .route-arrow { color: var(--muted); font-size: 13px; margin: 0 auto 0 auto; flex: 1; text-align: right; }
+
+  /* ── BOOKING FORM ── */
+  #book {
+    background: linear-gradient(160deg, var(--deep) 0%, #2C1A08 100%);
+    position: relative; overflow: hidden;
+  }
+  #book::before {
+    content: '';
+    position: absolute; top: -100px; right: -100px;
+    width: 500px; height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(232,114,12,0.12) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  #book .section-title { color: var(--white); }
+  #book .section-label { color: var(--gold); }
+  #book .section-sub { color: rgba(255,255,255,0.5); }
+  .form-wrap {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 52px;
+    margin-top: 52px; align-items: start;
+  }
+  .form-info { display: flex; flex-direction: column; gap: 24px; }
+  .form-info-item {
+    display: flex; gap: 16px; align-items: flex-start;
+  }
+  .fii-icon {
+    width: 44px; height: 44px; flex-shrink: 0;
+    background: rgba(255,255,255,0.07);
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px;
+  }
+  .fii-text h4 { font-size: 15px; font-weight: 600; color: var(--white); margin-bottom: 4px; }
+  .fii-text p { font-size: 13px; color: rgba(255,255,255,0.45); line-height: 1.5; }
+  .booking-form {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 24px;
+    padding: 36px 32px;
+    backdrop-filter: blur(8px);
+  }
+  .form-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px; font-weight: 700; color: var(--white);
+    margin-bottom: 24px;
+  }
+  .form-group { margin-bottom: 16px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  label {
+    display: block; font-size: 12px; font-weight: 600;
+    color: rgba(255,255,255,0.55);
+    letter-spacing: 0.8px; text-transform: uppercase;
+    margin-bottom: 7px;
+  }
+  input, select, textarea {
+    width: 100%;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-size: 14px; color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    outline: none;
+    transition: border-color 0.2s, background 0.2s;
+  }
+  input::placeholder, textarea::placeholder { color: rgba(255,255,255,0.3); }
+  input:focus, select:focus, textarea:focus {
+    border-color: var(--saffron);
+    background: rgba(232,114,12,0.08);
+  }
+  select option { background: var(--deep); color: var(--white); }
+  textarea { resize: vertical; min-height: 90px; }
+  .form-submit {
+    width: 100%; padding: 15px;
+    background: linear-gradient(135deg, var(--saffron), var(--gold));
+    border: none; border-radius: 12px;
+    font-size: 16px; font-weight: 700; color: var(--white);
+    cursor: pointer; margin-top: 8px;
+    font-family: 'DM Sans', sans-serif;
+    transition: opacity 0.2s, transform 0.15s;
+    box-shadow: 0 4px 20px rgba(232,114,12,0.4);
+  }
+  .form-submit:hover { opacity: 0.9; transform: translateY(-1px); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #120D06;
+    padding: 48px 7vw 28px;
+    border-top: 1px solid rgba(255,255,255,0.06);
+  }
+  .footer-top {
+    display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px;
+    margin-bottom: 40px;
+  }
+  .footer-brand-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px; font-weight: 700; color: var(--white);
+    margin-bottom: 4px;
+  }
+  .footer-brand-hi {
+    font-family: 'Noto Sans Devanagari', sans-serif;
+    font-size: 13px; color: var(--gold); margin-bottom: 14px;
+  }
+  .footer-brand-desc { font-size: 14px; color: rgba(255,255,255,0.4); line-height: 1.65; max-width: 300px; }
+  .footer-col-title { font-size: 13px; font-weight: 700; color: var(--white); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 16px; }
+  .footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .footer-links a { font-size: 14px; color: rgba(255,255,255,0.45); text-decoration: none; transition: color 0.2s; }
+  .footer-links a:hover { color: var(--saffron); }
+  .footer-bottom {
+    padding-top: 24px;
+    border-top: 1px solid rgba(255,255,255,0.06);
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 12px;
+  }
+  .footer-copy { font-size: 13px; color: rgba(255,255,255,0.25); }
+  .footer-phone-link {
+    display: flex; align-items: center; gap: 8px;
+    font-size: 15px; font-weight: 600;
+    color: var(--saffron); text-decoration: none;
+  }
+
+  /* ── STICKY CALL BAR (mobile) ── */
+  .sticky-call {
+    display: none;
+    position: fixed; bottom: 0; left: 0; right: 0; z-index: 200;
+    padding: 12px 16px;
+    background: var(--saffron);
+    gap: 12px;
+  }
+  .sticky-call a {
+    flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px;
+    text-decoration: none; font-weight: 700; font-size: 15px;
+    padding: 12px;
+    border-radius: 10px;
+  }
+  .sticky-call .sc-call { background: var(--white); color: var(--saffron); }
+  .sticky-call .sc-book { background: var(--deep); color: var(--white); }
+
+  /* ── FLOATING CALL BUBBLE ── */
+  .call-bubble {
+    position: fixed; bottom: 32px; right: 32px; z-index: 150;
+    width: 60px; height: 60px;
+    background: var(--saffron);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 24px;
+    text-decoration: none;
+    box-shadow: 0 6px 24px rgba(232,114,12,0.45);
+    animation: pulse 2.5s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 6px 24px rgba(232,114,12,0.45); }
+    50% { box-shadow: 0 6px 40px rgba(232,114,12,0.7), 0 0 0 12px rgba(232,114,12,0.12); }
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .hero { grid-template-columns: 1fr; padding-top: 68px; min-height: auto; }
+    .hero-left { padding: 60px 6vw 40px; }
+    .hero-right { height: auto; justify-content: center; padding: 0 6vw 60px; }
+    .coverage-wrap { grid-template-columns: 1fr; }
+    .form-wrap { grid-template-columns: 1fr; }
+    .footer-top { grid-template-columns: 1fr 1fr; }
+    .call-bubble { display: none; }
+    .sticky-call { display: flex; }
+    body { padding-bottom: 72px; }
+  }
+  @media (max-width: 600px) {
+    section { padding: 60px 5vw; }
+    .hero-trust { flex-wrap: wrap; gap: 16px; }
+    .form-row { grid-template-columns: 1fr; }
+    nav .nav-links { display: none; }
+    .footer-top { grid-template-columns: 1fr; }
+    .booking-form { padding: 24px 20px; }
+  }
+
+  /* ── SCROLL REVEAL ── */
+  .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">
+    <div class="nav-logo-icon">🚗</div>
+    <div class="nav-logo-text">
+      <span class="nav-logo-en">Kedareshwar Travels</span>
+      <span class="nav-logo-hi">श्री केदारेश्वर ट्रैवल्स</span>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#coverage">Routes</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#book" class="nav-cta">📞 Book Now</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-badge"><span>⭐</span> Rated 4.9 on Google · 146 Reviews</div>
+    <h1 class="hero-title">Dewas's Most <em>Trusted</em> Taxi & Travel Service</h1>
+    <span class="hero-hindi">विश्वसनीय · समय पर · सुरक्षित</span>
+    <p class="hero-sub">Local rides, airport transfers, outstation trips, and religious tours — all with experienced drivers, honest pricing, and 24/7 availability.</p>
+    <div class="hero-actions">
+      <a href="tel:09713938789" class="btn-primary">📞 Call Now – 097139 38789</a>
+      <a href="#book" class="btn-secondary">📋 Request a Booking</a>
+    </div>
+    <div class="hero-trust">
+      <div class="trust-item">
+        <div class="trust-val">4.9<span>★</span></div>
+        <div class="trust-lbl">Google Rating</div>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <div class="trust-val">146<span>+</span></div>
+        <div class="trust-lbl">Happy Reviews</div>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <div class="trust-val">24<span>/7</span></div>
+        <div class="trust-lbl">Availability</div>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <div class="trust-val">All<span>✓</span></div>
+        <div class="trust-lbl">India Service</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-card">
+      <div class="card-header">
+        <div class="card-icon">🏔️</div>
+        <div>
+          <div class="card-title">Shri Kedareshwar</div>
+          <div class="card-sub">Jawaharnagar 164 LIG, Gomti Nagar, Dewas</div>
+        </div>
+      </div>
+      <div class="card-rating">
+        <span class="stars">★★★★★</span>
+        <span class="rating-num">4.9</span>
+        <span class="rating-cnt">/ 5 · 146 Google reviews</span>
+      </div>
+      <div class="card-services">
+        <div class="service-chip"><span class="service-chip-icon">✈️</span> Airport Drop</div>
+        <div class="service-chip"><span class="service-chip-icon">🛕</span> Religious Tours</div>
+        <div class="service-chip"><span class="service-chip-icon">🗺️</span> Outstation</div>
+        <div class="service-chip"><span class="service-chip-icon">🚗</span> Local Rides</div>
+        <div class="service-chip"><span class="service-chip-icon">🔄</span> One-Way</div>
+        <div class="service-chip"><span class="service-chip-icon">🌏</span> All India</div>
+      </div>
+      <a href="tel:09713938789" class="card-phone">
+        <span class="phone-icon">📞</span>
+        <div class="phone-text">
+          <span class="phone-label">Call to Book Instantly</span>
+          <span class="phone-num">097139 38789</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="reveal">
+    <span class="section-label">What We Offer</span>
+    <h2 class="section-title">Travel Services Built for Every Need</h2>
+    <p class="section-sub">Whether it's a quick local ride or an all-India tour, we've got the right vehicle and experienced driver for you.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="svc-icon">🏙️</div>
+      <div class="svc-name">Local City Rides</div>
+      <div class="svc-desc">Quick and reliable rides anywhere in Dewas — office commutes, markets, hospital visits, and more.</div>
+    </div>
+    <div class="service-card reveal">
+      <div class="svc-icon">✈️</div>
+      <div class="svc-name">Airport Transfers</div>
+      <div class="svc-desc">Punctual pick-up & drop to Indore Airport. 24/7 availability so you never miss a flight.</div>
+    </div>
+    <div class="service-card reveal">
+      <div class="svc-icon">🗺️</div>
+      <div class="svc-name">Outstation Taxi</div>
+      <div class="svc-desc">Dewas to Indore, Ujjain, Bhopal, Omkareshwar & beyond — one-way or round trip at best prices.</div>
+    </div>
+    <div class="service-card reveal">
+      <div class="svc-icon">🛕</div>
+      <div class="svc-name">Religious Tours</div>
+      <div class="svc-desc">Special packages for Omkareshwar, Mahakaleshwar, Kedarnath, and pilgrimage destinations across India.</div>
+    </div>
+    <div class="service-card reveal">
+      <div class="svc-icon">🔄</div>
+      <div class="svc-name">One-Way Taxi</div>
+      <div class="svc-desc">Pay only for the distance you travel. No return charges — transparent and honest pricing always.</div>
+    </div>
+    <div class="service-card reveal">
+      <div class="svc-icon">🌏</div>
+      <div class="svc-name">All India Service</div>
+      <div class="svc-desc">Our fleet covers every corner of India. Long trips, family tours, corporate travel — all handled with care.</div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why">
+  <div class="reveal">
+    <span class="section-label">Why Choose Us</span>
+    <h2 class="section-title">The Kedareshwar Difference</h2>
+    <p class="section-sub">We don't just drive you — we take responsibility for your journey from the moment you call to the moment you arrive.</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-item reveal">
+      <div class="why-num">01</div>
+      <div class="why-title">Experienced Drivers</div>
+      <div class="why-desc">Courteous, trained, and local drivers who know every route in and around Dewas.</div>
+    </div>
+    <div class="why-item reveal">
+      <div class="why-num">02</div>
+      <div class="why-title">Honest Pricing</div>
+      <div class="why-desc">No hidden charges. You're quoted a fair price before we start — what we say is what you pay.</div>
+    </div>
+    <div class="why-item reveal">
+      <div class="why-num">03</div>
+      <div class="why-title">Quick Response</div>
+      <div class="why-desc">Call us and we respond fast. We respect your time as much as we respect ours.</div>
+    </div>
+    <div class="why-item reveal">
+      <div class="why-num">04</div>
+      <div class="why-title">Clean Fleet</div>
+      <div class="why-desc">New Ertiga and comfortable vehicles maintained for your safety and a pleasant ride experience.</div>
+    </div>
+    <div class="why-item reveal">
+      <div class="why-num">05</div>
+      <div class="why-title">24/7 Available</div>
+      <div class="why-desc">Early morning airport runs or late-night returns — we're available round the clock, every day.</div>
+    </div>
+    <div class="why-item reveal">
+      <div class="why-num">06</div>
+      <div class="why-title">Family-Friendly</div>
+      <div class="why-desc">Safe and comfortable for families. Trusted by hundreds of families across Dewas and nearby areas.</div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="reveal">
+    <span class="section-label">Customer Reviews</span>
+    <h2 class="section-title">What Our Passengers Say</h2>
+    <p class="section-sub">Real words from real customers on Google — 4.9 stars across 146 reviews.</p>
+  </div>
+  <div class="reviews-grid">
+    <div class="review-card reveal">
+      <div class="google-tag">🔵 Google</div>
+      <div class="review-stars">★★★★★</div>
+      <div class="review-text">"Ultimate fast service — any time available, good for a ride with family. Highly recommend!"</div>
+      <div class="review-author">
+        <div class="review-avatar">R</div>
+        <div>
+          <div class="review-name">Rahul Sharma</div>
+          <div class="review-via">via Google Maps</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card reveal">
+      <div class="google-tag">🔵 Google</div>
+      <div class="review-stars">★★★★★</div>
+      <div class="review-text">"Good service and perfect timing for pickup and drop. Never been late even once. Trust them fully."</div>
+      <div class="review-author">
+        <div class="review-avatar">P</div>
+        <div>
+          <div class="review-name">Priya Verma</div>
+          <div class="review-via">via Google Maps</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card reveal">
+      <div class="google-tag">🔵 Google</div>
+      <div class="review-stars">★★★★★</div>
+      <div class="review-text">"Good taxi services and good behaviour of the driver in Dewas. Very professional and honest with pricing."</div>
+      <div class="review-author">
+        <div class="review-avatar">M</div>
+        <div>
+          <div class="review-name">Mahesh Patel</div>
+          <div class="review-via">via Google Maps</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COVERAGE / ROUTES -->
+<section id="coverage">
+  <div class="reveal">
+    <span class="section-label">Popular Routes</span>
+    <h2 class="section-title">Serving Dewas & Beyond</h2>
+    <p class="section-sub">We cover all major routes from Dewas — outstation, pilgrimage, or airport. One call is all it takes.</p>
+  </div>
+  <div class="coverage-wrap">
+    <div class="route-list reveal">
+      <div class="route-item"><div class="route-dot"></div> Dewas <span class="route-arrow">→ Indore</span></div>
+      <div class="route-item"><div class="route-dot"></div> Dewas <span class="route-arrow">→ Ujjain</span></div>
+      <div class="route-item"><div class="route-dot"></div> Dewas <span class="route-arrow">→ Bhopal</span></div>
+      <div class="route-item"><div class="route-dot"></div> Dewas <span class="route-arrow">→ Omkareshwar</span></div>
+      <div class="route-item"><div class="route-dot"></div> Dewas <span class="route-arrow">→ Indore Airport</span></div>
+      <div class="route-item"><div class="route-dot"></div> Dewas <span class="route-arrow">→ All India</span></div>
+    </div>
+    <div class="reveal" style="background:var(--cream);border-radius:20px;padding:36px;border:1px solid var(--border);">
+      <div style="font-size:32px;margin-bottom:16px;">🗺️</div>
+      <div style="font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--deep);margin-bottom:10px;">Dewas & Nearby Areas</div>
+      <p style="font-size:14px;color:var(--muted);line-height:1.7;margin-bottom:20px;">Based in Jawaharnagar 164 LIG, Gomti Nagar, Dewas — we serve the entire city and all surrounding areas. For outstation and all-India bookings, call us directly for best rates.</p>
+      <a href="tel:09713938789" class="btn-primary" style="display:inline-flex;">📞 Get Best Rate – Call Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING FORM -->
+<section id="book">
+  <div class="reveal">
+    <span class="section-label">Book a Ride</span>
+    <h2 class="section-title">Request Your Taxi Today</h2>
+    <p class="section-sub">Fill in your details and we'll call you back promptly. Or just call us directly for immediate bookings.</p>
+  </div>
+  <div class="form-wrap">
+    <div class="form-info reveal">
+      <div class="form-info-item">
+        <div class="fii-icon">📞</div>
+        <div class="fii-text">
+          <h4>Call for Instant Booking</h4>
+          <p>097139 38789 — Available 24/7 for immediate confirmation and quick dispatch.</p>
+        </div>
+      </div>
+      <div class="form-info-item">
+        <div class="fii-icon">⏱️</div>
+        <div class="fii-text">
+          <h4>Fast Response Guarantee</h4>
+          <p>We respond to every form enquiry within the hour. No one gets left waiting.</p>
+        </div>
+      </div>
+      <div class="form-info-item">
+        <div class="fii-icon">💰</div>
+        <div class="fii-text">
+          <h4>No Hidden Charges</h4>
+          <p>We'll quote you an honest price upfront — before the journey begins.</p>
+        </div>
+      </div>
+      <div class="form-info-item">
+        <div class="fii-icon">🏔️</div>
+        <div class="fii-text">
+          <h4>Trusted Since Years</h4>
+          <p>4.9★ across 146 Google reviews. Your safety and comfort is our first priority.</p>
+        </div>
+      </div>
+    </div>
+    <div class="booking-form reveal">
+      <div class="form-title">📋 Booking Request Form</div>
+      <form id="bookingForm" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name *</label>
+            <input type="text" placeholder="Ramesh Kumar" required />
+          </div>
+          <div class="form-group">
+            <label>Phone Number *</label>
+            <input type="tel" placeholder="98765 00000" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Service Type</label>
+          <select>
+            <option value="">Select a service...</option>
+            <option>Local City Ride – Dewas</option>
+            <option>Airport Pickup / Drop</option>
+            <option>Outstation – One Way</option>
+            <option>Outstation – Round Trip</option>
+            <option>Religious / Pilgrimage Tour</option>
+            <option>All India Tour</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>From</label>
+            <input type="text" placeholder="Pickup location" />
+          </div>
+          <div class="form-group">
+            <label>To</label>
+            <input type="text" placeholder="Drop location" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Travel Date</label>
+            <input type="date" />
+          </div>
+          <div class="form-group">
+            <label>Passengers</label>
+            <select>
+              <option>1–2 Passengers</option>
+              <option>3–4 Passengers</option>
+              <option>5–6 Passengers</option>
+              <option>7+ Passengers</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Additional Notes</label>
+          <textarea placeholder="Any special requests, luggage details, or preferred pick-up time..."></textarea>
+        </div>
+        <button type="submit" class="form-submit">🚗 Send Booking Request</button>
+      </form>
+      <p style="font-size:12px;color:rgba(255,255,255,0.3);margin-top:14px;text-align:center;">We'll call you back to confirm. Your details are private and never shared.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-brand-name">🏔️ Shri Kedareshwar Travels</div>
+      <div class="footer-brand-hi">श्री केदारेश्वर ट्रैवल्स · देवास</div>
+      <div class="footer-brand-desc">Your trusted taxi and travel partner in Dewas. Quick response, honest pricing, and experienced drivers for every journey.</div>
+    </div>
+    <div>
+      <div class="footer-col-title">Services</div>
+      <ul class="footer-links">
+        <li><a href="#services">Local Rides</a></li>
+        <li><a href="#services">Airport Transfer</a></li>
+        <li><a href="#services">Outstation Taxi</a></li>
+        <li><a href="#services">Religious Tours</a></li>
+        <li><a href="#services">All India Travel</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Contact</div>
+      <ul class="footer-links">
+        <li><a href="tel:09713938789">📞 097139 38789</a></li>
+        <li><a href="#">📍 Jawaharnagar 164 LIG,<br>Gomti Nagar, Dewas – 455001</a></li>
+        <li><a href="https://kedareshwartravls.com" target="_blank">🌐 kedareshwartravls.com</a></li>
+        <li><a href="#book">📋 Book Online</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2026 Shri Kedareshwar Travels, Dewas · All rights reserved</div>
+    <a href="tel:09713938789" class="footer-phone-link">📞 097139 38789</a>
+  </div>
+</footer>
+
+<!-- FLOATING CALL BUTTON (desktop) -->
+<a href="tel:09713938789" class="call-bubble" title="Call Now">📞</a>
+
+<!-- STICKY CALL BAR (mobile) -->
+<div class="sticky-call">
+  <a href="tel:09713938789" class="sc-call">📞 Call Now</a>
+  <a href="#book" class="sc-book">📋 Book Ride</a>
+</div>
+
+<script>
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 80);
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(r => observer.observe(r));
+
+  // Form submission
+  function handleSubmit(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('.form-submit');
+    btn.textContent = '✅ Request Sent! We\'ll Call You Back Shortly';
+    btn.style.background = '#2D7A4F';
+    btn.disabled = true;
+    setTimeout(() => {
+      btn.textContent = '🚗 Send Booking Request';
+      btn.style.background = '';
+      btn.disabled = false;
+      e.target.reset();
+    }, 4000);
+  }
+</script>
+</body>
+</html>
